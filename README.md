@@ -130,7 +130,7 @@ Select **Export reorder report** to create `reorder-report.csv`. The report incl
 The inventory file header is:
 
 ```csv
-id, name, quantity, price,reorderLevel
+id, name, quantity, price, reorderLevel
 ```
 
 Keep CSV values valid before manually editing `inventory.csv`. Item quantities and reorder levels must be non-negative integers, and prices must be valid non-negative numbers. Duplicate item IDs are not allowed.
