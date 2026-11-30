@@ -86,19 +86,19 @@ Always open the project folder as the workspace root. The app reads and writes C
 
 1. Enter the item name, quantity, unit price, and reorder level.
 3. Select **Add item**.
-4. The item receives a new ID and the inventory is automatically saved.
+4. The item receives a new ID, and the inventory is automatically saved.
 
 Quantity and reorder level must be non-negative whole numbers. Unit price must be a valid non-negative number.
   Reorder level is the threshold for when you want to order new items. When you go below the reorder level, it will tell you you need to restock.
 
-### Updatean item
+### Update an item
 
 1. Select the item in the table.
 2. Change the fields in the form.
 3. Select **Update selected**.
 
 **The app does not currently provide a delete button.**
-deleting entries from the cvs file also doesn't work
+Deleting entries from the cvs file also doesn't work
 
 ### Clear the form
 
@@ -130,7 +130,7 @@ Select **Export reorder report** to create `reorder-report.csv`. The report incl
 The inventory file header is:
 
 ```csv
-id,name,quantity,price,reorderLevel
+id, name, quantity, price,reorderLevel
 ```
 
 Keep CSV values valid before manually editing `inventory.csv`. Item quantities and reorder levels must be non-negative integers, and prices must be valid non-negative numbers. Duplicate item IDs are not allowed.
