@@ -40,7 +40,7 @@ javac -version
 ```
 
 Both commands should display a Java 11 or newer version. If Java is missing or the commands are not recognized, 
-install a JDK from [Adoptium](https://adoptium.net/) or your operating system's package manager.
+install a JDK from [Oracle](https://www.oracle.com/java/technologies/downloads/) or your operating system's package manager.
 
 ## Run from the command line
 
